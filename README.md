@@ -18,10 +18,22 @@
 - $ git remote add origin URL: https://github.com/eduardolopezi-web/ProyectoFinal_Lopez.git
 - $ git push -u origin main
 - 2.3 Verificar en GITHUB la conexion con NetBeans
-# **III. Objetivo del Proyecto**
+# **III. Introduccion - Problematica**
+#Hoy en día las empresas manejan grandes cantidades de información digital, lo que las hace vulnerables a amenazas como ataques informáticos, robo de datos, malware y errores humanos.
+Muchas organizaciones no cuentan con una plataforma centralizada donde puedan consultar consejos, tips y reglamentaciones de ciberseguridad, lo que provoca malas prácticas y riesgos innecesarios.
+Este proyecto busca solucionar eso mediante un sistema web donde se puedan administrar y consultar contenidos de ciberseguridad.
+# **IV. Objetivo General**
+#Desarrollar un sistema web en Java (NetBeans) que permita registrar, consultar, editar y eliminar información relacionada con consejos, tips y reglamentación de ciberseguridad, clasificados por categorías.
+# **V. Alcance del Proyecto**
+#El sistema permitirá:
+- Registrar publicaciones (consejos, tips, reglamentación)
+- Clasificarlas en 5 categorías:
+- Seguridad
+- Redes
+- Base de datos
+- Hardware
+- Usuarios
+- Consultar información
+- Editar y eliminar registros
+- Tener interfaz web básica con menú de navegación
 
-#Desarrollar una aplicación web en Java que permita gestionar información sobre consejos, buenas prácticas y legislación en seguridad informática a nivel empresarial, mediante un sistema CRUD (altas, consultas, edición y eliminación), con el fin de fortalecer la protección de la información dentro de las organizaciones.
-
-# **IV. Alcance del Proyecto**
-
-- El sistema permitirá registrar, consultar, editar y eliminar información relacionada con la seguridad informática empresarial, incluyendo categorías y niveles de riesgo. La aplicación estará enfocada en la gestión de información de seguridad informática, la visualización de consejos y normativas empresariales, el uso de base de datos para almacenamiento estructurado y la integración con herramientas de control de versiones como GitHub. No incluirá autenticación avanzada ni conexión a sistemas externos, limitándose a un entorno académico funcional desarrollado en Java Web.
